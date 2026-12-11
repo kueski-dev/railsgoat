@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 source "https://rubygems.org"
 
-gem "rails", "~> 8.0.0"
+gem "rails", "~> 8.0.4", ">= 8.0.4.1"
 
 ruby "3.4.1"
 
@@ -14,7 +14,7 @@ gem "minitest"
 gem "pry-rails" # not in dev group in case running via prod/staging @ a training
 gem "puma", "~> 6.0"
 gem "rake"
-gem "responders"
+gem "responders", ">= 3.2.1"
 gem "ruby-prof"
 gem "sassc-rails"
 gem "simplecov", require: false, group: :test
@@ -25,7 +25,7 @@ gem "turbolinks"
 gem "sprockets-rails"
 gem "importmap-rails"
 gem "stimulus-rails"
-gem "turbo-rails"
+gem "turbo-rails", ">= 2.0.22"
 
 # Add SMTP server support using MailCatcher
 # NOTE: https://github.com/sj26/mailcatcher#bundler
@@ -49,7 +49,7 @@ group :development, :test, :mysql do
   gem "database_cleaner"
   gem "launchy"
   gem "selenium-webdriver"
-  gem "rspec-rails"
+  gem "rspec-rails", ">= 8.0.3"
   gem "test-unit"
 end
 
